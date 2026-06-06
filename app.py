@@ -3,7 +3,7 @@ import pickle
 import pandas as pd
 
 # Load model
-with open(r"C:\Users\DELL\Desktop\ML_Flow\mlruns\6\models\m-2de2c0fd918e431c81d31474f06c0704\artifacts\model.pkl", "rb") as f:
+with open(r"model.pkl", "rb") as f:
     model = pickle.load(f)
 
 st.set_page_config(
